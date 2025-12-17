@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">GetResultFromActivity</string>
+    <string name="button_auth">Представиться</string>
+    <string name="checkbox_middle_name">У меня есть отчество</string>
+    <string name="user_last_name">Фамилия</string>
+    <string name="user_first_name">Имя</string>
+    <string name="user_middle_name">Отчество</string>
+    <string name="button_save_data">Сохранить</string>
+</resources>
